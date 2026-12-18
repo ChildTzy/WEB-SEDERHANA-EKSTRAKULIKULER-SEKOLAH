@@ -1,8 +1,8 @@
 <?php
-$host = 'localhost';
-$dbname = 'ekskul_man21';
-$username = 'root';
-$password = '';
+$host = 'sql207.infinityfree.com';
+$dbname = 'if0_43726085_db_ekskul';
+$username = 'if0_43726085';
+$password = 'Ragil12345vc';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $username, $password, [
